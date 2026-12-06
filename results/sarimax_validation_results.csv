@@ -1,0 +1,4 @@
+configuration,order,seasonal_order,weekday_indicators,validation_days,validation_observations,MAE,RMSE,weekend_morning_observations,weekend_morning_MAE,weekend_morning_bias,fit_seconds,rolling_seconds,runtime_seconds,fit_converged,convergence_warnings,update_method_for_validation,update_benchmark_days,append_benchmark_seconds,extend_benchmark_seconds,append_extend_max_prediction_difference
+Current SARIMAX,"(1, 1, 1)","(1, 1, 1, 24)",False,28,670,77.8,115.13,24,228.63,228.63,269.26,0.63,269.89,True,,extend,7.0,21.88,0.17,0.0
+SARIMAX with weekday indicators,"(1, 1, 1)","(1, 1, 1, 24)",True,28,670,78.01,115.43,24,239.05,239.05,347.07,0.63,347.7,True,,,,,,
+SARIMAX without seasonal differencing,"(1, 1, 1)","(1, 0, 1, 24)",False,28,670,83.51,123.08,24,268.78,268.78,166.91,0.4,167.31,False,Maximum Likelihood optimization failed to converge. Check mle_retvals,,,,,

@@ -1,0 +1,7 @@
+validation_scope,model_name,validation_days,evaluated_hours,MAE,RMSE,bias,fit_seconds,rolling_seconds,runtime_seconds
+All validation days,Current Random Forest,12,285,42.2,61.13,18.59,0.54,0.4,0.94
+All validation days,Random Forest with holiday context,12,285,43.36,62.98,19.28,0.46,0.41,0.87
+All validation days,Same-hour-last-week baseline,12,285,61.48,89.05,33.94,0.0,0.01,0.01
+Christmas window (Dec 24-28),Current Random Forest,5,117,52.6,70.65,41.97,0.54,0.4,0.94
+Christmas window (Dec 24-28),Random Forest with holiday context,5,117,54.87,73.96,43.5,0.46,0.41,0.87
+Christmas window (Dec 24-28),Same-hour-last-week baseline,5,117,80.28,109.17,72.06,0.0,0.01,0.01

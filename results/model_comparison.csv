@@ -1,0 +1,4 @@
+model_name,evaluated_hours,MAE,RMSE,runtime_seconds,selection
+Random Forest,668,48.04,81.31,2.31,Selected final model
+Same-hour-last-week baseline,668,63.06,110.35,0.32,Compared
+SARIMAX,668,68.81,104.7,434.11,Compared

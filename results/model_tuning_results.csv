@@ -1,0 +1,4 @@
+n_estimators,max_depth,validation_observations,MAE,RMSE,runtime_seconds
+100,15,670,56.0,87.4,2.3
+200,20,670,56.44,88.07,4.27
+50,10,670,57.66,88.84,1.5

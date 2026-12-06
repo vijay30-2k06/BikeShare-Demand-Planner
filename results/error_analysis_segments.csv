@@ -1,0 +1,13 @@
+group,model_name,observed_hours,MAE,RMSE,bias
+All test timestamps,Random Forest,668,48.0404,81.3072,22.2710
+All test timestamps,SARIMAX,668,68.8129,104.6968,33.5704
+All test timestamps,Same-hour-last-week baseline,668,63.0569,110.3482,35.5539
+Holiday,Random Forest,23,88.3043,131.5977,88.3043
+Holiday,SARIMAX,23,92.6957,126.7236,88.7826
+Holiday,Same-hour-last-week baseline,23,197.3478,261.4850,197.3478
+Weekday,Random Forest,453,45.5276,80.0458,14.8918
+Weekday,SARIMAX,453,50.6402,77.0823,8.7726
+Weekday,Same-hour-last-week baseline,453,60.7241,106.6897,27.6115
+Weekend,Random Forest,192,49.1458,76.2133,31.7708
+Weekend,SARIMAX,192,108.8281,148.9772,85.4635
+Weekend,Same-hour-last-week baseline,192,52.4740,85.5463,34.9115
