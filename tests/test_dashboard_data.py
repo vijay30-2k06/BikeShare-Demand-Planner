@@ -4,13 +4,20 @@ import pandas as pd
 
 from src.dashboard_data import (
     MODEL_NAMES,
+    available_model_names,
     available_forecast_dates,
     build_daily_forecast,
     calculate_daily_metrics,
     load_dashboard_assets,
+    train_dashboard_hist_gradient,
     train_dashboard_selected_random_forest,
 )
 from src.explain import RANDOM_FOREST_CANDIDATE
+from src.hist_gradient_tuning import (
+    FINAL_HIST_GRADIENT_MODEL_NAME,
+    TUNED_HIST_GRADIENT_MODEL_NAME,
+    TUNED_HIST_GRADIENT_CONFIG,
+)
 from src.modeling import SELECTED_RF_FEATURES
 
 
@@ -20,6 +27,15 @@ class DashboardDataTests(unittest.TestCase):
         cls.assets = load_dashboard_assets()
         cls.random_forest, cls.training_features = train_dashboard_selected_random_forest(
             cls.assets
+        )
+        cls.hist_gradient, cls.hist_gradient_features = train_dashboard_hist_gradient(
+            cls.assets
+        )
+        cls.final_hist_gradient, cls.final_hist_gradient_features = (
+            train_dashboard_hist_gradient(
+                cls.assets,
+                model_name=FINAL_HIST_GRADIENT_MODEL_NAME,
+            )
         )
         cls.forecast_dates = available_forecast_dates(cls.assets)
 
@@ -84,6 +100,86 @@ class DashboardDataTests(unittest.TestCase):
         candidate = self.assets.selected_rf_comparison.iloc[0]
         self.assertEqual(candidate["model_name"], RANDOM_FOREST_CANDIDATE)
         self.assertEqual(candidate["evaluated_hours"], 668)
+
+    def test_hgb_is_enabled_with_its_own_saved_predictions_and_evaluation(self):
+        self.assertIn(
+            TUNED_HIST_GRADIENT_MODEL_NAME,
+            available_model_names(self.assets),
+        )
+        rows, explanation = build_daily_forecast(
+            self.assets,
+            self.forecast_dates[0],
+            TUNED_HIST_GRADIENT_MODEL_NAME,
+            hist_gradient=self.hist_gradient,
+            training_features=self.hist_gradient_features,
+        )
+
+        self.assertEqual(len(rows), 24)
+        self.assertEqual(
+            explanation["model_name"],
+            TUNED_HIST_GRADIENT_MODEL_NAME,
+        )
+        self.assertEqual(len(explanation["peak_hours"]), 3)
+        self.assertEqual(
+            int(self.assets.hist_gradient_evaluation.iloc[0]["common_evaluation_hours"]),
+            668,
+        )
+        self.assertEqual(
+            self.assets.hist_gradient_evaluation.iloc[0]["evaluation_type"],
+            "Retrospective final-test evaluation",
+        )
+
+    def test_final_hgb_uses_its_separate_configuration_and_artifacts(self):
+        self.assertIn(
+            FINAL_HIST_GRADIENT_MODEL_NAME,
+            available_model_names(self.assets),
+        )
+        final_row = self.final_hist_gradient.named_steps["model"]
+        tuned_row = self.hist_gradient.named_steps["model"]
+        self.assertEqual(final_row.learning_rate, 0.15)
+        self.assertEqual(final_row.max_iter, 200)
+        self.assertEqual(final_row.max_leaf_nodes, 15)
+        self.assertEqual(tuned_row.learning_rate, 0.10)
+
+        forecast_date = self.forecast_dates[0]
+        final_rows, explanation = build_daily_forecast(
+            self.assets,
+            forecast_date,
+            FINAL_HIST_GRADIENT_MODEL_NAME,
+            hist_gradient=self.final_hist_gradient,
+            training_features=self.final_hist_gradient_features,
+        )
+        tuned_rows, _ = build_daily_forecast(
+            self.assets,
+            forecast_date,
+            TUNED_HIST_GRADIENT_MODEL_NAME,
+            hist_gradient=self.hist_gradient,
+            training_features=self.hist_gradient_features,
+        )
+
+        self.assertEqual(len(final_rows), 24)
+        self.assertEqual(explanation["model_name"], FINAL_HIST_GRADIENT_MODEL_NAME)
+        self.assertEqual(len(explanation["peak_hours"]), 3)
+        self.assertFalse(
+            final_rows["predicted_cnt"].equals(tuned_rows["predicted_cnt"])
+        )
+        self.assertEqual(
+            int(self.assets.final_hist_gradient_evaluation.iloc[0][
+                "common_evaluation_hours"
+            ]),
+            668,
+        )
+        self.assertEqual(
+            self.assets.final_hist_gradient_evaluation.iloc[0][
+                "model_configuration"
+            ],
+            TUNED_HIST_GRADIENT_CONFIG["name"],
+        )
+        self.assertTrue(
+            self.assets.final_hist_gradient_comparison["evaluated_hours"]
+            .eq(668)
+            .all()
+        )
 
 
 if __name__ == "__main__":

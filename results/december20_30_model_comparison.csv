@@ -1,0 +1,4 @@
+model_name,observed_hours,predicted_hours,prediction_coverage_pct,MAE,RMSE,bias,runtime_seconds
+Random Forest,262,262,100.0000,66.5649,109.4635,60.1756,2.3100
+SARIMAX,262,262,100.0000,76.3740,113.2849,64.9313,434.1100
+Same-hour-last-week baseline,262,262,100.0000,98.5763,156.6599,94.1031,0.3200

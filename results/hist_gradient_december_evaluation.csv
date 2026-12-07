@@ -1,0 +1,2 @@
+evaluation_type,forecast_period,model_name,model_configuration,forecast_hours,predicted_hours,prediction_coverage_pct,available_actual_hours,common_evaluation_hours,MAE,RMSE,runtime_seconds
+Retrospective final-test evaluation,2012-12-04 through 2012-12-31,"HistGradientBoosting (lag_24, no lag_168)",HGB lr=0.10 iter=200 leaves=31,672,672,100.0,670,668,43.07634730538922,72.12481903587755,1.375149599974975

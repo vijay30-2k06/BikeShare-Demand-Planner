@@ -5,19 +5,32 @@ __pycache__/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+.cache/
 .ipynb_checkpoints/
 
-# Virtual environments
+# Virtual environments and test environments
 .venv/
 venv/
 env/
 ENV/
+.tox/
+.nox/
 
 # Local secrets
 .env
 .env.*
 !.env.example
 .streamlit/secrets.toml
+
+# IDE user state and temporary files
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/shelf/
+.idea/httpRequests/
+.vscode/.browse.VC.db
+.vscode/ipch/
+.vscode/.ropeproject/
+*.sublime-workspace
 
 # Test and coverage output
 .coverage
@@ -34,8 +47,15 @@ dist/
 *.temp
 *.swp
 *.swo
+*~
+*.bak
+*.orig
+*.rej
 *.log
+*.log.*
 
 # Operating-system files
 .DS_Store
 Thumbs.db
+Desktop.ini
+ehthumbs.db

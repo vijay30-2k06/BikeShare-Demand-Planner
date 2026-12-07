@@ -40,6 +40,14 @@ HIST_GRADIENT_CONFIGURATIONS = (
     },
 )
 
+HIST_GRADIENT_MODEL_NAME = "HistGradientBoosting (lag_24, no lag_168)"
+SELECTED_HIST_GRADIENT_CONFIG = {
+    "name": "HGB lr=0.10 iter=200 leaves=31",
+    "learning_rate": 0.10,
+    "max_iter": 200,
+    "max_leaf_nodes": 31,
+}
+
 
 def build_hist_gradient_model(
     config: Mapping[str, object],

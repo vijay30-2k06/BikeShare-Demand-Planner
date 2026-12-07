@@ -1,0 +1,129 @@
+window,configuration,segment,observed_hours,MAE,RMSE,bias,overprediction_hours,underprediction_hours,exact_hours
+2012-10-09 to 2012-11-05,Historical Random Forest,All timestamps,636,58.3443,98.5298,-15.7877,269,354,13
+2012-10-09 to 2012-11-05,Historical Random Forest,Weekday (Saturday),96,59.4479,85.1006,-14.2188,41,54,1
+2012-10-09 to 2012-11-05,Historical Random Forest,Weekday (Sunday),96,59.0417,87.5876,-20.7083,40,55,1
+2012-10-09 to 2012-11-05,Historical Random Forest,Weekday (Weekday),444,57.9550,103.3521,-15.0631,188,245,11
+2012-10-09 to 2012-11-05,Historical Random Forest,Evening peak,108,118.2778,173.6558,-21.5741,43,65,0
+2012-10-09 to 2012-11-05,Historical Random Forest,Morning peak,78,74.2692,117.0706,-41.5256,23,55,0
+2012-10-09 to 2012-11-05,Historical Random Forest,Other,450,41.2000,64.0912,-9.9378,203,234,13
+2012-10-09 to 2012-11-05,Historical Random Forest,Low-demand days,132,85.1061,145.2809,34.0606,83,47,2
+2012-10-09 to 2012-11-05,Selected Random Forest reference,All timestamps,636,55.7579,90.8414,-15.2830,271,347,18
+2012-10-09 to 2012-11-05,Selected Random Forest reference,Weekday (Saturday),96,50.1979,78.8649,-21.8646,36,59,1
+2012-10-09 to 2012-11-05,Selected Random Forest reference,Weekday (Sunday),96,70.1771,106.3674,-28.9688,38,54,4
+2012-10-09 to 2012-11-05,Selected Random Forest reference,Weekday (Weekday),444,53.8423,89.6080,-10.9009,197,234,13
+2012-10-09 to 2012-11-05,Selected Random Forest reference,Evening peak,108,111.8519,158.1675,-29.8519,43,65,0
+2012-10-09 to 2012-11-05,Selected Random Forest reference,Morning peak,78,63.8077,87.6509,-28.7308,23,53,2
+2012-10-09 to 2012-11-05,Selected Random Forest reference,Other,450,40.9000,65.7824,-9.4556,205,229,16
+2012-10-09 to 2012-11-05,Selected Random Forest reference,Low-demand days,132,67.4167,107.4691,40.9470,88,41,3
+2012-10-09 to 2012-11-05,Selected RF + 24h mean,All timestamps,636,53.1069,86.8554,-18.6918,278,343,15
+2012-10-09 to 2012-11-05,Selected RF + 24h mean,Weekday (Saturday),96,50.1354,81.0695,-31.9271,34,60,2
+2012-10-09 to 2012-11-05,Selected RF + 24h mean,Weekday (Sunday),96,62.9375,89.3207,-23.7083,41,53,2
+2012-10-09 to 2012-11-05,Selected RF + 24h mean,Weekday (Weekday),444,51.6239,87.5216,-14.7455,203,230,11
+2012-10-09 to 2012-11-05,Selected RF + 24h mean,Evening peak,108,111.5185,154.2288,-37.7222,42,66,0
+2012-10-09 to 2012-11-05,Selected RF + 24h mean,Morning peak,78,65.8205,95.3857,-41.6923,19,59,0
+2012-10-09 to 2012-11-05,Selected RF + 24h mean,Other,450,36.8844,58.1048,-10.1378,217,218,15
+2012-10-09 to 2012-11-05,Selected RF + 24h mean,Low-demand days,132,63.4848,97.9672,32.6667,86,46,0
+2012-10-09 to 2012-11-05,Selected RF + 48h mean,All timestamps,636,55.4072,90.6954,-19.9230,261,359,16
+2012-10-09 to 2012-11-05,Selected RF + 48h mean,Weekday (Saturday),96,44.8438,68.7419,-8.3021,41,52,3
+2012-10-09 to 2012-11-05,Selected RF + 48h mean,Weekday (Sunday),96,71.0312,101.8807,-22.5312,43,51,2
+2012-10-09 to 2012-11-05,Selected RF + 48h mean,Weekday (Weekday),444,54.3131,92.2861,-21.8716,177,256,11
+2012-10-09 to 2012-11-05,Selected RF + 48h mean,Evening peak,108,112.7870,159.7517,-34.4352,41,66,1
+2012-10-09 to 2012-11-05,Selected RF + 48h mean,Morning peak,78,73.7179,104.2151,-46.3846,19,58,1
+2012-10-09 to 2012-11-05,Selected RF + 48h mean,Other,450,38.4622,60.1508,-11.8533,201,235,14
+2012-10-09 to 2012-11-05,Selected RF + 48h mean,Low-demand days,132,67.0833,100.8383,37.7652,92,40,0
+2012-10-09 to 2012-11-05,Selected RF + 72h mean,All timestamps,636,57.0833,93.5053,-16.6557,259,366,11
+2012-10-09 to 2012-11-05,Selected RF + 72h mean,Weekday (Saturday),96,45.3958,71.9360,-10.9583,43,52,1
+2012-10-09 to 2012-11-05,Selected RF + 72h mean,Weekday (Sunday),96,69.6562,102.4456,-16.8646,43,52,1
+2012-10-09 to 2012-11-05,Selected RF + 72h mean,Weekday (Weekday),444,56.8919,95.5825,-17.8423,173,262,9
+2012-10-09 to 2012-11-05,Selected RF + 72h mean,Evening peak,108,118.6852,166.2280,-22.0556,41,67,0
+2012-10-09 to 2012-11-05,Selected RF + 72h mean,Morning peak,78,69.9615,98.3418,-42.6795,21,57,0
+2012-10-09 to 2012-11-05,Selected RF + 72h mean,Other,450,40.0667,63.6330,-10.8489,197,242,11
+2012-10-09 to 2012-11-05,Selected RF + 72h mean,Low-demand days,132,75.6061,118.5673,51.6515,92,40,0
+2012-10-09 to 2012-11-05,Selected RF + 24h/48h means,All timestamps,636,55.1808,90.2672,-20.0047,272,352,12
+2012-10-09 to 2012-11-05,Selected RF + 24h/48h means,Weekday (Saturday),96,50.0521,78.9832,-21.0729,38,55,3
+2012-10-09 to 2012-11-05,Selected RF + 24h/48h means,Weekday (Sunday),96,64.8750,92.5415,-18.7083,45,49,2
+2012-10-09 to 2012-11-05,Selected RF + 24h/48h means,Weekday (Weekday),444,54.1937,92.0392,-20.0541,189,248,7
+2012-10-09 to 2012-11-05,Selected RF + 24h/48h means,Evening peak,108,113.1667,158.8057,-36.7222,43,64,1
+2012-10-09 to 2012-11-05,Selected RF + 24h/48h means,Morning peak,78,75.3974,108.4598,-47.9103,21,57,0
+2012-10-09 to 2012-11-05,Selected RF + 24h/48h means,Other,450,37.7600,58.5188,-11.1556,208,231,11
+2012-10-09 to 2012-11-05,Selected RF + 24h/48h means,Low-demand days,132,66.5455,100.4667,35.2879,90,41,1
+2012-10-09 to 2012-11-05,Selected RF + 24h/48h/72h means,All timestamps,636,55.6415,91.2397,-17.2233,271,352,13
+2012-10-09 to 2012-11-05,Selected RF + 24h/48h/72h means,Weekday (Saturday),96,50.3229,81.1726,-18.1979,42,52,2
+2012-10-09 to 2012-11-05,Selected RF + 24h/48h/72h means,Weekday (Sunday),96,64.6875,91.9370,-15.5833,41,52,3
+2012-10-09 to 2012-11-05,Selected RF + 24h/48h/72h means,Weekday (Weekday),444,54.8356,93.1255,-17.3671,188,248,8
+2012-10-09 to 2012-11-05,Selected RF + 24h/48h/72h means,Evening peak,108,113.1667,159.1868,-25.1852,44,64,0
+2012-10-09 to 2012-11-05,Selected RF + 24h/48h/72h means,Morning peak,78,72.9487,104.9507,-46.4872,19,59,0
+2012-10-09 to 2012-11-05,Selected RF + 24h/48h/72h means,Other,450,38.8356,61.4382,-10.2400,208,229,13
+2012-10-09 to 2012-11-05,Selected RF + 24h/48h/72h means,Low-demand days,132,74.6667,114.8641,44.5758,91,41,0
+2012-10-09 to 2012-11-05,Selected RF + 24h mean and trend,All timestamps,636,56.4025,93.0088,-19.5723,279,344,13
+2012-10-09 to 2012-11-05,Selected RF + 24h mean and trend,Weekday (Saturday),96,50.0521,81.1028,-15.9479,42,51,3
+2012-10-09 to 2012-11-05,Selected RF + 24h mean and trend,Weekday (Sunday),96,65.6875,92.9452,-16.9583,42,51,3
+2012-10-09 to 2012-11-05,Selected RF + 24h mean and trend,Weekday (Weekday),444,55.7680,95.4013,-20.9212,195,242,7
+2012-10-09 to 2012-11-05,Selected RF + 24h mean and trend,Evening peak,108,115.9074,163.2229,-37.5370,41,67,0
+2012-10-09 to 2012-11-05,Selected RF + 24h mean and trend,Morning peak,78,77.6795,114.4666,-47.6538,22,55,1
+2012-10-09 to 2012-11-05,Selected RF + 24h mean and trend,Other,450,38.4333,59.6749,-10.3933,216,222,12
+2012-10-09 to 2012-11-05,Selected RF + 24h mean and trend,Low-demand days,132,68.8485,103.7761,36.8788,88,43,1
+2012-11-06 to 2012-12-03,Historical Random Forest,All timestamps,670,55.9985,87.4023,-0.3687,318,335,17
+2012-11-06 to 2012-12-03,Historical Random Forest,Weekday (Saturday),96,70.7083,110.9373,3.6667,48,45,3
+2012-11-06 to 2012-12-03,Historical Random Forest,Weekday (Sunday),96,48.1250,71.5802,1.1042,52,43,1
+2012-11-06 to 2012-12-03,Historical Random Forest,Weekday (Weekday),478,54.6255,84.8932,-1.4749,218,247,13
+2012-11-06 to 2012-12-03,Historical Random Forest,Evening peak,112,89.4464,112.8154,-12.1250,46,64,2
+2012-11-06 to 2012-12-03,Historical Random Forest,Morning peak,84,92.4048,129.1896,11.1667,41,43,0
+2012-11-06 to 2012-12-03,Historical Random Forest,Other,474,41.6435,69.5194,0.3650,231,228,15
+2012-11-06 to 2012-12-03,Historical Random Forest,Low-demand days,168,78.1429,115.1183,56.2262,128,37,3
+2012-11-06 to 2012-12-03,Selected Random Forest reference,All timestamps,670,49.9269,84.7774,13.1328,400,253,17
+2012-11-06 to 2012-12-03,Selected Random Forest reference,Weekday (Saturday),96,68.3750,117.9120,34.8750,69,27,0
+2012-11-06 to 2012-12-03,Selected Random Forest reference,Weekday (Sunday),96,38.6562,69.1635,-5.3646,50,43,3
+2012-11-06 to 2012-12-03,Selected Random Forest reference,Weekday (Weekday),478,48.4854,79.5054,12.4812,281,183,14
+2012-11-06 to 2012-12-03,Selected Random Forest reference,Evening peak,112,82.0893,106.8211,12.5893,61,51,0
+2012-11-06 to 2012-12-03,Selected Random Forest reference,Morning peak,84,80.6071,121.8029,25.4405,52,31,1
+2012-11-06 to 2012-12-03,Selected Random Forest reference,Other,474,36.8903,69.5253,11.0802,287,171,16
+2012-11-06 to 2012-12-03,Selected Random Forest reference,Low-demand days,168,79.6429,124.3830,68.3571,137,28,3
+2012-11-06 to 2012-12-03,Selected RF + 24h mean,All timestamps,670,51.5507,83.7346,11.6701,404,256,10
+2012-11-06 to 2012-12-03,Selected RF + 24h mean,Weekday (Saturday),96,62.5521,107.8482,32.1562,69,27,0
+2012-11-06 to 2012-12-03,Selected RF + 24h mean,Weekday (Sunday),96,35.3958,58.4719,1.2292,55,41,0
+2012-11-06 to 2012-12-03,Selected RF + 24h mean,Weekday (Weekday),478,52.5858,82.4935,9.6527,280,188,10
+2012-11-06 to 2012-12-03,Selected RF + 24h mean,Evening peak,112,87.2500,110.4235,15.9464,63,49,0
+2012-11-06 to 2012-12-03,Selected RF + 24h mean,Morning peak,84,85.7857,121.0988,21.1190,50,34,0
+2012-11-06 to 2012-12-03,Selected RF + 24h mean,Other,474,37.0485,66.5640,8.9852,291,173,10
+2012-11-06 to 2012-12-03,Selected RF + 24h mean,Low-demand days,168,78.3393,117.8675,63.6488,144,24,0
+2012-11-06 to 2012-12-03,Selected RF + 48h mean,All timestamps,670,48.2672,77.9889,8.3537,377,280,13
+2012-11-06 to 2012-12-03,Selected RF + 48h mean,Weekday (Saturday),96,42.3646,66.0988,11.8229,61,33,2
+2012-11-06 to 2012-12-03,Selected RF + 48h mean,Weekday (Sunday),96,33.8646,49.6585,6.8021,56,39,1
+2012-11-06 to 2012-12-03,Selected RF + 48h mean,Weekday (Weekday),478,52.3452,84.5732,7.9686,260,208,10
+2012-11-06 to 2012-12-03,Selected RF + 48h mean,Evening peak,112,78.4107,105.9381,12.6607,60,52,0
+2012-11-06 to 2012-12-03,Selected RF + 48h mean,Morning peak,84,81.1310,123.6219,16.2738,52,32,0
+2012-11-06 to 2012-12-03,Selected RF + 48h mean,Other,474,35.3207,56.8965,5.9325,265,196,13
+2012-11-06 to 2012-12-03,Selected RF + 48h mean,Low-demand days,168,68.8571,104.5476,54.0119,138,28,2
+2012-11-06 to 2012-12-03,Selected RF + 72h mean,All timestamps,670,49.0164,77.6980,7.3806,371,285,14
+2012-11-06 to 2012-12-03,Selected RF + 72h mean,Weekday (Saturday),96,42.8438,64.5895,20.5521,65,30,1
+2012-11-06 to 2012-12-03,Selected RF + 72h mean,Weekday (Sunday),96,38.1354,56.6957,9.5729,59,35,2
+2012-11-06 to 2012-12-03,Selected RF + 72h mean,Weekday (Weekday),478,52.4414,83.5371,4.2950,247,220,11
+2012-11-06 to 2012-12-03,Selected RF + 72h mean,Evening peak,112,79.7054,104.1024,9.0804,60,51,1
+2012-11-06 to 2012-12-03,Selected RF + 72h mean,Morning peak,84,84.2262,124.0687,9.1310,46,37,1
+2012-11-06 to 2012-12-03,Selected RF + 72h mean,Other,474,35.5253,56.9621,6.6688,265,197,12
+2012-11-06 to 2012-12-03,Selected RF + 72h mean,Low-demand days,168,70.6369,106.7457,56.6012,138,27,3
+2012-11-06 to 2012-12-03,Selected RF + 24h/48h means,All timestamps,670,49.4313,79.7804,8.2493,387,273,10
+2012-11-06 to 2012-12-03,Selected RF + 24h/48h means,Weekday (Saturday),96,44.2500,70.1314,11.1875,64,32,0
+2012-11-06 to 2012-12-03,Selected RF + 24h/48h means,Weekday (Sunday),96,35.3750,54.6891,4.7292,54,40,2
+2012-11-06 to 2012-12-03,Selected RF + 24h/48h means,Weekday (Weekday),478,53.2950,85.6332,8.3661,269,201,8
+2012-11-06 to 2012-12-03,Selected RF + 24h/48h means,Evening peak,112,81.4554,107.9814,16.1696,62,50,0
+2012-11-06 to 2012-12-03,Selected RF + 24h/48h means,Morning peak,84,83.5595,125.3532,13.6548,49,35,0
+2012-11-06 to 2012-12-03,Selected RF + 24h/48h means,Other,474,35.8165,58.7968,5.4198,276,188,10
+2012-11-06 to 2012-12-03,Selected RF + 24h/48h means,Low-demand days,168,68.9226,103.9780,53.1845,140,27,1
+2012-11-06 to 2012-12-03,Selected RF + 24h/48h/72h means,All timestamps,670,49.8254,78.8187,6.0761,377,288,5
+2012-11-06 to 2012-12-03,Selected RF + 24h/48h/72h means,Weekday (Saturday),96,40.2604,62.0461,6.5104,59,37,0
+2012-11-06 to 2012-12-03,Selected RF + 24h/48h/72h means,Weekday (Sunday),96,37.3333,57.2191,5.4375,53,43,0
+2012-11-06 to 2012-12-03,Selected RF + 24h/48h/72h means,Weekday (Weekday),478,54.2552,85.3055,6.1172,265,208,5
+2012-11-06 to 2012-12-03,Selected RF + 24h/48h/72h means,Evening peak,112,81.5357,106.0881,8.3393,62,50,0
+2012-11-06 to 2012-12-03,Selected RF + 24h/48h/72h means,Morning peak,84,83.9524,125.4608,10.0952,45,39,0
+2012-11-06 to 2012-12-03,Selected RF + 24h/48h/72h means,Other,474,36.2848,57.7273,4.8291,270,199,5
+2012-11-06 to 2012-12-03,Selected RF + 24h/48h/72h means,Low-demand days,168,67.7083,101.7984,52.0655,138,30,0
+2012-11-06 to 2012-12-03,Selected RF + 24h mean and trend,All timestamps,670,47.5806,76.2984,4.6045,383,276,11
+2012-11-06 to 2012-12-03,Selected RF + 24h mean and trend,Weekday (Saturday),96,43.7083,65.2002,8.7708,63,31,2
+2012-11-06 to 2012-12-03,Selected RF + 24h mean and trend,Weekday (Sunday),96,31.3958,48.8836,-0.7083,53,42,1
+2012-11-06 to 2012-12-03,Selected RF + 24h mean and trend,Weekday (Weekday),478,51.6088,82.6200,4.8347,267,203,8
+2012-11-06 to 2012-12-03,Selected RF + 24h mean and trend,Evening peak,112,77.1339,100.6698,6.7946,62,50,0
+2012-11-06 to 2012-12-03,Selected RF + 24h mean and trend,Morning peak,84,84.1548,124.6176,9.9167,50,34,0
+2012-11-06 to 2012-12-03,Selected RF + 24h mean and trend,Other,474,34.1160,55.5151,3.1456,271,192,11
+2012-11-06 to 2012-12-03,Selected RF + 24h mean and trend,Low-demand days,168,64.2262,97.1430,47.1429,137,30,1

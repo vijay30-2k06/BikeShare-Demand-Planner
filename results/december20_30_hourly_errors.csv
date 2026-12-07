@@ -1,0 +1,73 @@
+hour,peak_period,model_name,observed_dates,MAE,RMSE,bias,overprediction_dates,underprediction_dates,exact_dates,consistency_pct,consistent_direction,mean_actual,mean_predicted
+0,Other hours,Random Forest,11,13.1818,15.9687,9.9091,9,2,0,81.8182,Overpredicted,22.3636,32.2727
+0,Other hours,SARIMAX,11,15.1818,18.4662,-10.0909,2,9,0,81.8182,Underpredicted,22.3636,12.2727
+0,Other hours,Same-hour-last-week baseline,11,27.7273,36.8893,21.9091,8,3,0,72.7273,Mixed,22.3636,44.2727
+1,Other hours,Random Forest,11,9.3636,11.4931,9.3636,11,0,0,100.0000,Overpredicted,17.6364,27.0000
+1,Other hours,SARIMAX,11,13.3636,16.2565,-12.6364,1,10,0,90.9091,Underpredicted,17.6364,5.0000
+1,Other hours,Same-hour-last-week baseline,11,17.7273,30.2279,15.9091,8,2,1,72.7273,Mixed,17.6364,33.5455
+2,Other hours,Random Forest,11,7.3636,9.2785,7.3636,10,0,1,90.9091,Overpredicted,10.0000,17.3636
+2,Other hours,SARIMAX,11,7.7273,11.0000,-7.3636,1,9,1,81.8182,Underpredicted,10.0000,2.6364
+2,Other hours,Same-hour-last-week baseline,11,12.3636,25.1794,11.8182,6,2,3,54.5455,Mixed,10.0000,21.8182
+3,Other hours,Random Forest,10,5.3000,7.1903,4.7000,9,1,0,90.0000,Overpredicted,5.2000,9.9000
+3,Other hours,SARIMAX,10,4.9000,6.3797,-4.1000,1,9,0,90.0000,Underpredicted,5.2000,1.1000
+3,Other hours,Same-hour-last-week baseline,10,7.0000,11.1265,5.4000,7,2,1,70.0000,Mixed,5.2000,10.6000
+4,Other hours,Random Forest,10,4.1000,5.9245,3.7000,9,1,0,90.0000,Overpredicted,4.1000,7.8000
+4,Other hours,SARIMAX,10,4.2000,4.5607,-3.4000,1,9,0,90.0000,Underpredicted,4.1000,0.7000
+4,Other hours,Same-hour-last-week baseline,10,3.6000,4.1231,3.0000,9,1,0,90.0000,Overpredicted,4.1000,7.1000
+5,Other hours,Random Forest,11,9.0000,12.2660,8.4545,9,2,0,81.8182,Overpredicted,10.2727,18.7273
+5,Other hours,SARIMAX,11,10.0909,11.4693,-6.4545,1,10,0,90.9091,Underpredicted,10.2727,3.8182
+5,Other hours,Same-hour-last-week baseline,11,11.6364,15.8745,10.5455,8,3,0,72.7273,Mixed,10.2727,20.8182
+6,Other hours,Random Forest,11,27.3636,37.0319,24.8182,9,1,1,81.8182,Overpredicted,35.5455,60.3636
+6,Other hours,SARIMAX,11,29.9091,35.8291,-1.0000,5,6,0,54.5455,Mixed,35.5455,34.5455
+6,Other hours,Same-hour-last-week baseline,11,39.0000,55.3526,37.3636,8,3,0,72.7273,Mixed,35.5455,72.9091
+7,Morning peak (07:00-09:00),Random Forest,11,74.4545,111.7851,72.4545,10,1,0,90.9091,Overpredicted,81.0909,153.5455
+7,Morning peak (07:00-09:00),SARIMAX,11,105.6364,121.6485,94.9091,10,1,0,90.9091,Overpredicted,81.0909,176.0000
+7,Morning peak (07:00-09:00),Same-hour-last-week baseline,11,137.2727,192.5475,137.2727,11,0,0,100.0000,Overpredicted,81.0909,218.3636
+8,Morning peak (07:00-09:00),Random Forest,11,185.9091,256.6347,185.9091,11,0,0,100.0000,Overpredicted,161.8182,347.7273
+8,Morning peak (07:00-09:00),SARIMAX,11,207.9091,241.4925,190.6364,9,2,0,81.8182,Overpredicted,161.8182,352.4545
+8,Morning peak (07:00-09:00),Same-hour-last-week baseline,11,259.2727,352.8716,256.5455,10,1,0,90.9091,Overpredicted,161.8182,418.3636
+9,Morning peak (07:00-09:00),Random Forest,11,109.0909,136.1169,108.3636,10,1,0,90.9091,Overpredicted,119.3636,227.7273
+9,Morning peak (07:00-09:00),SARIMAX,11,90.0909,109.1350,72.6364,8,3,0,72.7273,Mixed,119.3636,192.0000
+9,Morning peak (07:00-09:00),Same-hour-last-week baseline,11,127.0909,160.7375,123.8182,10,1,0,90.9091,Overpredicted,119.3636,243.1818
+10,Other hours,Random Forest,11,67.3636,78.5765,48.2727,8,3,0,72.7273,Mixed,97.1818,145.4545
+10,Other hours,SARIMAX,11,53.9091,67.8374,34.8182,8,3,0,72.7273,Mixed,97.1818,132.0000
+10,Other hours,Same-hour-last-week baseline,11,81.9091,102.2239,75.1818,9,2,0,81.8182,Overpredicted,97.1818,172.3636
+11,Other hours,Random Forest,11,69.8182,83.4920,57.4545,9,2,0,81.8182,Overpredicted,122.2727,179.7273
+11,Other hours,SARIMAX,11,55.4545,77.9464,50.3636,8,3,0,72.7273,Mixed,122.2727,172.6364
+11,Other hours,Same-hour-last-week baseline,11,98.0909,124.4585,95.0000,9,2,0,81.8182,Overpredicted,122.2727,217.2727
+12,Other hours,Random Forest,11,78.6364,107.4527,67.9091,10,1,0,90.9091,Overpredicted,141.8182,209.7273
+12,Other hours,SARIMAX,11,87.0909,110.8283,81.6364,9,2,0,81.8182,Overpredicted,141.8182,223.4545
+12,Other hours,Same-hour-last-week baseline,11,129.4545,157.6527,129.4545,11,0,0,100.0000,Overpredicted,141.8182,271.2727
+13,Other hours,Random Forest,11,87.7273,110.0764,66.2727,9,2,0,81.8182,Overpredicted,145.4545,211.7273
+13,Other hours,SARIMAX,11,85.0000,105.9335,77.0000,9,2,0,81.8182,Overpredicted,145.4545,222.4545
+13,Other hours,Same-hour-last-week baseline,11,118.7273,143.9280,118.7273,11,0,0,100.0000,Overpredicted,145.4545,264.1818
+14,Other hours,Random Forest,11,80.5455,102.8114,55.6364,9,2,0,81.8182,Overpredicted,145.3636,201.0000
+14,Other hours,SARIMAX,11,81.2727,99.7870,65.6364,9,2,0,81.8182,Overpredicted,145.3636,211.0000
+14,Other hours,Same-hour-last-week baseline,11,107.0000,128.8717,99.3636,10,1,0,90.9091,Overpredicted,145.3636,244.7273
+15,Other hours,Random Forest,11,79.8182,104.2793,73.4545,8,3,0,72.7273,Mixed,142.4545,215.9091
+15,Other hours,SARIMAX,11,92.3636,108.0900,82.0000,9,2,0,81.8182,Overpredicted,142.4545,224.4545
+15,Other hours,Same-hour-last-week baseline,11,118.6364,150.6824,118.4545,10,1,0,90.9091,Overpredicted,142.4545,260.9091
+16,Evening peak (16:00-19:00),Random Forest,11,91.9091,121.3466,88.2727,10,1,0,90.9091,Overpredicted,159.6364,247.9091
+16,Evening peak (16:00-19:00),SARIMAX,11,122.6364,145.7323,122.6364,11,0,0,100.0000,Overpredicted,159.6364,282.2727
+16,Evening peak (16:00-19:00),Same-hour-last-week baseline,11,163.5455,194.6776,163.5455,10,0,1,90.9091,Overpredicted,159.6364,323.1818
+17,Evening peak (16:00-19:00),Random Forest,11,149.6364,199.5404,149.2727,10,1,0,90.9091,Overpredicted,174.7273,324.0000
+17,Evening peak (16:00-19:00),SARIMAX,11,217.4545,239.4938,217.4545,11,0,0,100.0000,Overpredicted,174.7273,392.1818
+17,Evening peak (16:00-19:00),Same-hour-last-week baseline,11,225.5455,294.2694,223.1818,9,2,0,81.8182,Overpredicted,174.7273,397.9091
+18,Evening peak (16:00-19:00),Random Forest,11,150.5455,196.1859,148.1818,9,2,0,81.8182,Overpredicted,141.4545,289.6364
+18,Evening peak (16:00-19:00),SARIMAX,11,199.0000,212.4872,199.0000,11,0,0,100.0000,Overpredicted,141.4545,340.4545
+18,Evening peak (16:00-19:00),Same-hour-last-week baseline,11,205.8182,280.4850,194.9091,9,2,0,81.8182,Overpredicted,141.4545,336.3636
+19,Evening peak (16:00-19:00),Random Forest,11,104.4545,137.1870,89.5455,8,3,0,72.7273,Mixed,83.8182,173.3636
+19,Evening peak (16:00-19:00),SARIMAX,11,137.0000,147.6966,137.0000,11,0,0,100.0000,Overpredicted,83.8182,220.8182
+19,Evening peak (16:00-19:00),Same-hour-last-week baseline,11,153.7273,195.5345,139.0000,9,2,0,81.8182,Overpredicted,83.8182,222.8182
+20,Other hours,Random Forest,11,76.8182,99.1046,70.2727,10,1,0,90.9091,Overpredicted,63.2727,133.5455
+20,Other hours,SARIMAX,11,82.5455,96.6361,82.3636,10,1,0,90.9091,Overpredicted,63.2727,145.6364
+20,Other hours,Same-hour-last-week baseline,11,109.5455,135.5752,97.5455,8,3,0,72.7273,Mixed,63.2727,160.8182
+21,Other hours,Random Forest,11,46.9091,60.0681,40.3636,9,2,0,81.8182,Overpredicted,48.0909,88.4545
+21,Other hours,SARIMAX,11,53.6364,67.2052,52.0000,10,1,0,90.9091,Overpredicted,48.0909,100.0909
+21,Other hours,Same-hour-last-week baseline,11,85.0000,103.5818,72.0909,7,4,0,63.6364,Mixed,48.0909,120.1818
+22,Other hours,Random Forest,11,29.7273,38.6911,23.7273,7,4,0,63.6364,Mixed,38.0909,61.8182
+22,Other hours,SARIMAX,11,35.8182,45.3070,26.7273,8,3,0,72.7273,Mixed,38.0909,64.8182
+22,Other hours,Same-hour-last-week baseline,11,62.1818,77.5183,55.2727,9,2,0,81.8182,Overpredicted,38.0909,93.3636
+23,Other hours,Random Forest,11,27.2727,37.5064,20.3636,8,3,0,72.7273,Mixed,30.4545,50.8182
+23,Other hours,SARIMAX,11,27.7273,33.9639,4.0909,5,6,0,54.5455,Mixed,30.4545,34.5455
+23,Other hours,Same-hour-last-week baseline,11,47.0000,58.5747,36.8182,8,3,0,72.7273,Mixed,30.4545,67.2727

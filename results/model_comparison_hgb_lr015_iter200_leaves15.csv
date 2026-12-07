@@ -1,0 +1,6 @@
+model_name,model_configuration,evaluated_hours,MAE,RMSE,runtime_seconds,selection
+Random Forest,,668,48.04,81.31,2.31,Selected final model
+Same-hour-last-week baseline,,668,63.06,110.35,0.32,Compared
+SARIMAX,,668,68.81,104.7,434.11,Compared
+"Random Forest candidate (lag_24, no lag_168)",,668,44.45,71.32,1.9,New separate candidate December evaluation
+"HistGradientBoosting (lr=0.15, iter=200, leaves=15)",HGB lr=0.15 iter=200 leaves=15,668,42.90269461077844,70.53547330253038,1.147749499999918,Final HGB configuration; retrospective final-test evaluation

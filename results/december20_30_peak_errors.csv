@@ -1,0 +1,10 @@
+peak_period,model_name,observed_hours,MAE,RMSE,bias,prediction_direction
+Evening peak (16:00-19:00),Random Forest,44,124.1364,167.2203,118.8182,Overpredicted
+Evening peak (16:00-19:00),SARIMAX,44,169.0227,190.7618,169.0227,Overpredicted
+Evening peak (16:00-19:00),Same-hour-last-week baseline,44,187.1591,245.6620,180.1591,Overpredicted
+Morning peak (07:00-09:00),Random Forest,33,123.1515,179.7082,122.2424,Overpredicted
+Morning peak (07:00-09:00),SARIMAX,33,134.5455,168.3523,119.3939,Overpredicted
+Morning peak (07:00-09:00),Same-hour-last-week baseline,33,174.5455,249.9530,172.5455,Overpredicted
+Other hours,Random Forest,185,42.7784,67.5142,35.1568,Overpredicted
+Other hours,SARIMAX,185,43.9622,66.8157,30.4595,Overpredicted
+Other hours,Same-hour-last-week baseline,185,63.9568,96.2253,59.6432,Overpredicted

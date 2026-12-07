@@ -1,0 +1,2 @@
+evaluation_type,forecast_period,model_name,model_configuration,forecast_hours,predicted_hours,prediction_coverage_pct,available_actual_hours,common_evaluation_hours,MAE,RMSE,runtime_seconds
+Retrospective final-test evaluation,2012-12-04 through 2012-12-31,"HistGradientBoosting (lr=0.15, iter=200, leaves=15)",HGB lr=0.15 iter=200 leaves=15,672,672,100.0,670,668,42.90269461077844,70.53547330253038,1.147749499999918
